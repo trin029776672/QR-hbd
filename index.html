@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy Birthday เด็กดื้อ ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      text-align: center;
+      font-family: sans-serif;
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      margin-top: 30px;
+      font-size: 30px;
+    }
+
+    img {
+      width: 80%;
+      max-width: 300px;
+      border-radius: 20px;
+      margin-top: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      border: none;
+      font-size: 16px;
+    }
+
+    /* ✨ พิมพ์ทีละตัว */
+    #text {
+      font-size: 18px;
+      padding: 0 20px;
+      min-height: 60px;
+    }
+
+    /* 🎈 ลูกโป่ง */
+    .balloon {
+      position: fixed;
+      bottom: -100px;
+      width: 40px;
+      height: 50px;
+      border-radius: 50%;
+      animation: float 6s infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-110vh); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🎂 Happy Birthday เด็กดื้อ ❤️</h1>
+
+  <!-- ✨ ข้อความพิมพ์ -->
+  <p id="text"></p>
+
+  <!-- 📸 รูปคู่ -->
+  <img src="https://drive.google.com/uc?export=view&id=1dFSn7LB34lqxgvJ_aOqlx63cHnQOQxC5">
+
+  <!-- 🎵 เพลง -->
+  <iframe id="yt"
+    width="90%" height="250"
+    src="https://www.youtube.com/embed/EBJf0slhj5A?autoplay=1&mute=1"
+    frameborder="0"
+    allow="autoplay">
+  </iframe>
+
+  <br>
+  <button onclick="play()">🔊 เปิดเสียง</button>
+
+  <!-- 🎈 ลูกโป่ง -->
+  <div class="balloon" style="left:10%; background:#ff4d6d;"></div>
+  <div class="balloon" style="left:30%; background:#ffd166; animation-delay:2s;"></div>
+  <div class="balloon" style="left:50%; background:#06d6a0; animation-delay:4s;"></div>
+  <div class="balloon" style="left:70%; background:#118ab2; animation-delay:1s;"></div>
+  <div class="balloon" style="left:90%; background:#ef476f; animation-delay:3s;"></div>
+
+  <script>
+    function play() {
+      document.getElementById("yt").src =
+      "https://www.youtube.com/embed/EBJf0slhj5A?autoplay=1";
+    }
+
+    // ✨ ข้อความพิมพ์ทีละตัว
+    const message = "ขอให้เด็กดื้อมีความสุขมากๆนะ ❤️ อยู่ด้วยกันไปนานๆเลยนะ 💖";
+    let i = 0;
+
+    function typing() {
+      if (i < message.length) {
+        document.getElementById("text").innerHTML += message.charAt(i);
+        i++;
+        setTimeout(typing, 60);
+      }
+    }
+
+    typing();
+  </script>
+
+</body>
+</html>
